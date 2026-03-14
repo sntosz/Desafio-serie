@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parque das Nações Indígenas",
+        "description": "Um dos maiores parques urbanos do mundo."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-54.5779, -20.4533],
+            [-54.5741, -20.4510],
+            [-54.5720, -20.4545],
+            [-54.5755, -20.4568],
+            [-54.5779, -20.4533]
+          ]
+        ]
+      }
+    }
+  ]
+}
